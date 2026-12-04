@@ -1,6 +1,18 @@
 {
  "about": "RimRunnerNewJersey 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
  "finals": {
+  "02b12cfd-9db3-428e-93fb-deaf53dae797": {
+   "awayMp": "f057b310-4ac1-43ed-bf74-d423843a6ed2",
+   "awayScore": 19,
+   "date": "2026-12-03",
+   "forfeit": false,
+   "homeMp": "5e8b6fab-e258-44f0-9300-fdd66f23ed0a",
+   "homeScore": 29,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "0c69abeb-0d34-4a7a-844f-37de78b229df": {
    "awayMp": "b1bceded-e849-4b76-9e0d-aef7aa997131",
    "awayScore": 67,
