@@ -100,6 +100,21 @@
    "state": "applied",
    "winner": "home"
   },
+  "af99375a-dac3-4993-af66-4d436b4c5336": {
+   "awayMp": "5a98a531-c0a9-4444-bbfe-08968fdbc4be",
+   "awayScore": 87,
+   "date": "2026-12-06",
+   "forfeit": false,
+   "gameId": "nj26-x001",
+   "gameType": "non-conference",
+   "homeMp": "758dfcaf-4e36-4cd5-b2c9-ba47b92c1530",
+   "homeScore": 71,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "c00278f6-ce24-4b23-8818-9923dc0cf331": {
    "awayMp": "ded51739-51f6-401f-ba49-dc23e3486e49",
    "awayScore": 35,
