@@ -25,6 +25,19 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "123a871c-815d-434c-a14c-b669879ffc3a": {
+   "awayMp": "f616b4c6-4d4d-464f-bd77-1a340893e65a",
+   "awayScore": 42,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "nj26-0071",
+   "homeMp": "6b29198c-03ea-4231-9b1a-29fea13bbd42",
+   "homeScore": 50,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "175ad98d-4882-47d1-a34e-c68b99bc3123": {
    "awayMp": "f616b4c6-4d4d-464f-bd77-1a340893e65a",
    "awayScore": 35,
@@ -62,6 +75,32 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "776fca19-2886-4b65-a79f-bd42f28eb34f": {
+   "awayMp": "b09844e8-cfbc-4a4b-b8f8-1fd4557c8247",
+   "awayScore": 28,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "nj26-0037",
+   "homeMp": "7ad5b117-52c9-4767-b323-b3c61a5080f8",
+   "homeScore": 16,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "80039bba-6d75-4527-9c17-69e483c59d10": {
+   "awayMp": "218476ce-e8e2-4711-92d1-0ec3b8da6a92",
+   "awayScore": 8,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "nj26-0087",
+   "homeMp": "3774ec98-501f-49f2-84a7-a0ae757f5cf4",
+   "homeScore": 17,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "955d9743-3ed0-4c7a-af12-8db7de611978": {
    "awayMp": "23bae8a4-95f3-4f43-99bb-9c0a28566b66",
    "awayScore": 82,
@@ -73,6 +112,19 @@
    "source": "scores-page",
    "state": "unlisted",
    "winner": "away"
+  },
+  "97403513-2042-4229-8853-d19582014e7b": {
+   "awayMp": "09130d6f-98a9-46c9-81a2-9083fb16deec",
+   "awayScore": 26,
+   "date": "2026-12-07",
+   "forfeit": false,
+   "gameId": "nj26-0011",
+   "homeMp": "9a3d93f8-619b-4f05-8a5c-5868d4e4e888",
+   "homeScore": 26,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "tie"
   },
   "9baf8b6b-3e83-4c35-a00f-1c6457a5b841": {
    "awayMp": "6b29198c-03ea-4231-9b1a-29fea13bbd42",
